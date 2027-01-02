@@ -11,11 +11,12 @@
         "Math"
       ],
       "solutions": {
-        "python3": "leetcode/9-palindrome-number/solution.py"
+        "python3": "leetcode/9-palindrome-number/solution.py",
+        "cpp": "leetcode/9-palindrome-number/solution.cpp"
       },
-      "runtime": "15 ms",
-      "memory": "19.6 MB",
-      "solvedAt": "2027-01-02T17:08:22.451Z"
+      "runtime": "10 ms",
+      "memory": "8.6 MB",
+      "solvedAt": "2027-01-02T17:10:18.618Z"
     }
   ]
 }
