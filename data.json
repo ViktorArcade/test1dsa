@@ -1,0 +1,21 @@
+{
+  "problems": [
+    {
+      "platform": "leetcode",
+      "id": "9",
+      "slug": "palindrome-number",
+      "title": "Palindrome Number",
+      "url": "https://leetcode.com/problems/palindrome-number/",
+      "difficulty": "Easy",
+      "tags": [
+        "Math"
+      ],
+      "solutions": {
+        "python3": "leetcode/9-palindrome-number/solution.py"
+      },
+      "runtime": "15 ms",
+      "memory": "19.6 MB",
+      "solvedAt": "2027-01-02T17:08:22.451Z"
+    }
+  ]
+}
