@@ -3,7 +3,7 @@
 ## Summary
 
 - **Total problems solved:** 1
-- **Total solutions:** 1
+- **Total solutions:** 2
 
 ### By Difficulty
 
@@ -23,4 +23,4 @@
 
 | # | Problem | Difficulty | Topics | Solutions | Solved |
 | ---: | --- | --- | --- | --- | --- |
-| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [python3](leetcode/9-palindrome-number/solution.py) | 2027-01-02 |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [cpp](leetcode/9-palindrome-number/solution.cpp), [python3](leetcode/9-palindrome-number/solution.py) | 2027-01-02 |
